@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  crypto-bot:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      # Mount the database file explicitly so it persists 
+      - ./data:/app/data
+    environment:
+      - PORT=3000
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD}

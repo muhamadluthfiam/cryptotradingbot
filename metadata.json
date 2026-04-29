@@ -1,0 +1,6 @@
+{
+  "name": "ZenAI Trading Agent",
+  "description": "An AI-powered trading bot with real-time dashboard, paper trading, and strict risk management using CCXT and Random Forest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
